@@ -1,0 +1,39 @@
+import Dados
+while True:
+#pergunta a operação
+    operacao = input("Qual seria a operação da sua conta:")
+
+    for i in operacao.split():
+        if i in Dados.lista_adicao:
+            operacao = "+"
+        elif i in Dados.lista_subtracao:
+            operacao = "-"
+        elif i in Dados.lista_divisao:
+            operacao = "/"
+        elif i in Dados.lista_multiplicacao:
+            operacao = "*"
+        elif i in Dados.lista_elevado:
+            operacao = "-"
+
+    #pergunta os numeros
+    num1 = int(input("\nQual sera o primeiro numero:"))
+    num2 = int(input("Qual sera o segundo numero:"))
+
+    #Realizador das operações
+    if operacao == "-":
+        resultado = num1 - num2
+    elif operacao == "+":
+        resultado = num1 + num2
+    elif operacao == "/":
+        resultado = num1 / num2
+    elif operacao == "*":
+        resultado = num1 * num2
+    elif operacao == "elevado":
+        resultado = num1 ** num2
+    try:
+        #mostra as contas e resultados
+        print (f"A soma de {num1} {operacao} {num2} é igual a {resultado}")
+        break
+    except NameError:
+        print ("\nOps parece que você Digitou uma operação invalida...")
+        continue
