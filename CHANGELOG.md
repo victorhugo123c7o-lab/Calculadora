@@ -2,6 +2,18 @@
 
 Todas as mudanças deste projeto serão anotadas neste arquivo.
 
+## Versão [2.2.0] -  Correção de 2 bugs - 21/12/26
+
+- Um bug que estava fechando o terminal do windows sozinho foi corrigido.
+
+- O motivo do bug erra porque o terminal do windows fecha automaticamente quando o programa termina.
+
+- Para corrigir isso apenas adicionei uma linha no final que força o sistema esperar o usuario apertar enter para fechar.
+
+- Outro Bug acontecia quando o usuario não digitava nenhum numero em para soma.
+
+- Para corrigir apenas coloquei um try e except que apenas avisa o usuario e não deixa o programa fechar.
+
 ## Versão [2.0.0] - Implementação do banco de dados - 21/12/26
 
 - Nesta versão [2.0.0] foi adicionado "Dados.py" é um banco de dados feito para auxiliar o sistema encontrar qual é a operação desejada pelo usuario utilizando split.

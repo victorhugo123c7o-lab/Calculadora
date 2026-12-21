@@ -16,8 +16,13 @@ while True:
             operacao = "-"
 
     #pergunta os numeros
-    num1 = int(input("\nQual sera o primeiro numero:"))
-    num2 = int(input("Qual sera o segundo numero:"))
+    try:
+        num1 = int(input("\nQual sera o primeiro numero:"))
+        num2 = int(input("Qual sera o segundo numero:"))
+    except ValueError:
+        print ("\nOps parece que você não digitou numeros...\n")
+        continue
+
 
     #Realizador das operações
     if operacao == "-":
@@ -35,5 +40,6 @@ while True:
         print (f"A soma de {num1} {operacao} {num2} é igual a {resultado}")
         break
     except NameError:
-        print ("\nOps parece que você Digitou uma operação invalida...")
+        print ("\nOps parece que você Digitou uma operação invalida...\n")
         continue
+input('precione enter para sair')
