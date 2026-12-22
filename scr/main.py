@@ -1,4 +1,6 @@
 import Dados
+import raiz_quadrada
+
 while True:
 #pergunta a operação
     operacao = input("Qual seria a operação da sua conta:")
@@ -13,12 +15,19 @@ while True:
         elif i in Dados.lista_multiplicacao:
             operacao = "*"
         elif i in Dados.lista_elevado:
-            operacao = "-"
+            operacao = "elevado"
+        elif i == "raiz":
+            raiz_quadrada.Raiz()
+        
+
+    if not operacao in ['+','-','/','*','elevado', ""]:
+        break
+
 
     #pergunta os numeros
     try:
-        num1 = int(input("\nQual sera o primeiro numero:"))
-        num2 = int(input("Qual sera o segundo numero:"))
+        num1 = float(input("\nQual sera o primeiro numero:"))
+        num2 = float(input("Qual sera o segundo numero:"))
     except ValueError:
         print ("\nOps parece que você não digitou numeros...\n")
         continue

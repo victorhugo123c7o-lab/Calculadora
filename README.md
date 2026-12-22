@@ -11,6 +11,7 @@
 - Divisão
 - Multiplicação
 - Exponenciação
+- Raiz Quadrada
 
 ## Como funciona?
 

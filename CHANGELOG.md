@@ -2,6 +2,22 @@
 
 Todas as mudanças deste projeto serão anotadas neste arquivo.
 
+## Versão [3.1.0] - Adicionado Raiz Quadrada e correções - 22/12/26
+
+- Foi adicionado conta de raiz quadrada porém não há um banco de dados á ela.
+
+- Bom Eu resolvi separa-lá do codigo principal por motivos de organização. O codigo dela será possivel ser encontarado em "scr" "raiz_quadrada.py"
+
+### Correções:
+
+- Um bug ocorria ao digitar numeros quebrados por exemplo "2.5".
+
+- A correção foi apenas trocar Int por Float.
+
+- Exponenciação tambem não estava funcionando devido ao meu desatento
+
+- A correção foi apenas trocar "-" por "elevado".
+
 ## Versão [2.2.0] -  Correção de 2 bugs - 21/12/26
 
 - Um bug que estava fechando o terminal do windows sozinho foi corrigido.
